@@ -1,0 +1,454 @@
+/*BERANDA USER*/
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container-3 {
+    margin: 0 24px;
+    background-image: url(../images/bg-2.jpeg);
+    background-size: cover;
+    border-radius: 32px;
+    z-index: -2;
+}
+
+.bg-blur {
+    background-color: rgba(255, 255, 255, 0.2);
+        /* putih transparan */
+    backdrop-filter: blur(25px);
+    border-radius: 32px;
+    padding: 32px;
+    height: 100vh;
+    z-index: 1;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 10px 36px;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+}
+
+nav ul li a {
+    color: #121212;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    width: 0;
+    height: 3px;
+    border-radius: 24%;
+    background: #333333;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+nav h3 {
+    padding: 0 10px;
+}
+
+
+nav ul li a.active::after {
+    content: '';
+    width: 100%;
+    height: 3px;
+    border-radius: 24%;
+    background: #333333;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+}
+
+.header-text {
+    margin-top: 18%;
+    font-size: 25px;
+    padding: 10px 12px;
+}
+
+.header-text p {
+    color: #A2C5D6;
+}
+
+.header-text h1 {
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+/*KATEGORI PILL BERANDA*/
+.kategori-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 20px 24px;
+}
+
+.kategori {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 1px solid #A2C5D6;
+    background-color: #f8f8f8;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/**CARD EVENT PREVIEW BERANDA*/
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 30px 24px;
+}
+
+.event-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.event-info {
+    padding: 15px;
+}
+
+.event-info h4 {
+    margin: 0 0 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #073024;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/*HEADER DETAIL EVENT*/
+.header-detail-page {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 10px 36px;
+    border-bottom: 1px solid #A2C5D6;
+}
+
+.header-detail-page h3{
+    font-size: 16px;
+    font-weight: 100;
+}
+
+.event-detail {
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.top-detail-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-detail-container a {
+    border: 1px solid #A2C5D6;
+    background-color: #ffffff;
+    color: #333;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 24px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.top-detail-container a:hover {
+    background-color: #A2C5D6;
+}
+
+.event-detail-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.event-img img {
+    max-width: 400px;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.event-detail-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.event-detail-info h1 {
+    margin-top: 0;
+    font-size: 32px;
+    color: #333;
+}
+
+.event-detail-info p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.sold-out-indicator {
+    color: red;
+    font-weight: bold;
+    background-color: #ffe6e6;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    width: fit-content;
+}
+
+.terjual {
+    border: 1px solid #A2C5D6;
+    background-color: #f3f3f3;
+    color: #333;
+    padding: 10px 10px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/*MENU EVENT*/
+.container-color {
+    margin: 0 24px;
+    padding: 12px 0;
+    background-color: #A2d5c6;
+    background-size: cover;
+    border-radius: 32px;
+    z-index: -2;
+}
+
+.event-catalog{
+    display: flex;
+    border: 1px solid #A2C5D6;
+    background-color: #ffffff;
+    overflow: hidden;
+    margin: 12px 24px;
+    border-radius: 24px;
+    transition: transform 0.2s;
+}
+
+.event-catalog img {
+    width: 520px;
+    height: 40vh;
+    object-fit: cover;
+}
+
+.event-catalog-info {
+    padding: 15px;
+}
+
+.btn-pesan,
+.btn-submit {
+    background-color: #073024;
+    color: #ffffff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-pesan,
+.btn-submit:hover {
+    background-color: #A2d5c6;
+    color: #073024;
+}
+
+.form-pesan form input {
+    padding: 5px 8px;
+    width: 120px;
+    border-radius: 12px;
+    border: 2px solid #A2D5C6;
+    outline: none;
+}
+
+.form-pesan {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    max-width: 400px;
+    background-color: #f9f9f9;
+}
+
+/*RIWAYAT PEMESANAN*/
+.tiket-box {
+    border: 1px dashed #aaa;
+    padding: 20px;
+    margin: 12px 24px;
+    background: #fefefe;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+}
+
+.badge-success {
+    background-color: #A2D5C6;
+    color: #555;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.fa-solid {
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #073024;
+    color: #def0e7;
+    margin: 4px;
+}
+
+.fa-solid:hover {
+    background-color: #A2D5C6;
+    color: #414141;
+    cursor: pointer;
+}
+
+/*PROFIL*/
+#btn-profil {
+    text-decoration: none;
+    background-color: #073024;
+    color: #ffffff;
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#btn-profil:hover {
+    background-color: #A2d5c6;
+    color: #073024;
+}
+
+.profil-container {
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.box-profil{
+    display: flex;
+}
+
+.box-profil .btn-logout {
+    height: fit-content;
+    text-decoration: none;
+    font-weight: 640;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #414141;
+    padding: 10px 24px;
+    margin: 0 24px;
+    border: none;
+    border-radius: 12px;
+    background-color: #def0e7;
+}
+
+.box-profil .btn-logout:hover {
+    background-color: #073024;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+form input {
+    padding: 5px 8px;
+    margin-bottom: 8px;
+    width: 196px;
+    border-radius: 12px;
+    border: 2px solid #A2D5C6;
+    outline: none;
+}
+
+#btn-update-profil {
+    background-color: #073024;
+    color: #ffffff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#btn-update-profil:hover {
+    background-color: #A2d5c6;
+    color: #073024;
+}
+
+/*FOOTER*/
+.footer {
+    background-color: #f2f2f2;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    margin-top: 100px;
+    border-top: 1px solid #ddd;
+}
+
+.footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
